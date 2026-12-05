@@ -1,0 +1,8 @@
+{
+  "name": "Game with Water",
+  "description": "TideForge Racing — 4-Discipline Sea, Land & Air Championship across a 1.6 km six-island OpenGL ES 3.0 archipelago featuring boats, 4x4 ATVs, foot sprints with wing-chutes, amphibious seaplanes, and offline Room progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
